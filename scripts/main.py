@@ -164,8 +164,8 @@ def get_project_id_from_git():
             return None
         
         remote_url = result.stdout.strip()
-        # 从 SSH URL 推断: git@gitlab.code.mob.com:group/project.git
-        # 从 HTTP URL 推断: http://gitlab.code.mob.com/group/project.git
+        # 从 SSH URL 推断: git@<gitlab_host>:group/project.git
+        # 从 HTTP URL 推断: http://<gitlab_host>/group/project.git
         gitlab_url = os.environ.get('GITLAB_URL', '')
         gitlab_host = gitlab_url.replace('http://', '').replace('https://', '').rstrip('/')
         

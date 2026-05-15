@@ -60,7 +60,7 @@ description: 查询 GitLab Merge Request、查看 MR 详情、执行 Merge、添
 
 | 变量名 | 必填 | 说明 |
 |--------|------|------|
-| `GITLAB_URL` | ✅ | GitLab 服务器地址（如 `http://gitlab.code.mob.com`） |
+| `GITLAB_URL` | ✅ | GitLab 服务器地址（如 `<gitlab_url>`） |
 | `GITLAB_TOKEN` | ✅ | GitLab Private Token（敏感字段，只能从环境变量读取） |
 | `GITLAB_SKILL_GLOBAL_CONFIG` | ❌ | 全局配置文件路径 |
 | `GITLAB_SKILL_PROJECT_CONFIG` | ❌ | 项目配置文件路径 |
@@ -70,16 +70,16 @@ description: 查询 GitLab Merge Request、查看 MR 详情、执行 Merge、添
 **方式 1：项目级 .env 文件**（推荐）
 ```bash
 # 项目根目录/.env
-GITLAB_URL=http://gitlab.code.mob.com
-GITLAB_TOKEN=your_gitlab_private_token
+GITLAB_URL=<gitlab_url>
+GITLAB_TOKEN=<your_token>
 ```
 
 **方式 2：系统环境变量**
 ```python
 import os
 
-os.environ['GITLAB_URL'] = 'http://gitlab.code.mob.com'
-os.environ['GITLAB_TOKEN'] = 'your_gitlab_private_token'
+os.environ['GITLAB_URL'] = '<gitlab_url>'
+os.environ['GITLAB_TOKEN'] = '<your_token>'
 os.environ['GITLAB_SKILL_GLOBAL_CONFIG'] = '<user_home>/.qoder/skills/gitlab-skill/config/project.json'
 os.environ['GITLAB_SKILL_PROJECT_CONFIG'] = '<project_path>/.qoder/skills/gitlab-skill/config/project.json'
 ```

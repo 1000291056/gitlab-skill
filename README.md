@@ -44,8 +44,8 @@ pip install requests
 
 ```bash
 # GitLab Configuration
-export GITLAB_URL=http://gitlab.code.mob.com
-export GITLAB_TOKEN=your_gitlab_private_token
+export GITLAB_URL=<gitlab_url>
+export GITLAB_TOKEN=<your_token>
 ```
 
 ⚠️ **重要提示**：
@@ -57,8 +57,8 @@ export GITLAB_TOKEN=your_gitlab_private_token
 
 ```bash
 # 项目根目录/.env
-GITLAB_URL=http://gitlab.code.mob.com
-GITLAB_TOKEN=your_gitlab_private_token
+GITLAB_URL=<gitlab_url>
+GITLAB_TOKEN=<your_token>
 ```
 
 ⚠️ **重要提示**：
@@ -70,8 +70,8 @@ GITLAB_TOKEN=your_gitlab_private_token
 
 | 变量名 | 必填 | 说明 | 示例值 |
 |--------|------|------|--------|
-| `GITLAB_URL` | ✅ | GitLab 服务器地址 | `http://gitlab.code.mob.com` |
-| `GITLAB_TOKEN` | ✅ | GitLab Private Token | `glpat-xxxx` |
+| `GITLAB_URL` | ✅ | GitLab 服务器地址 | `<gitlab_url>` |
+| `GITLAB_TOKEN` | ✅ | GitLab Private Token | `<your_token>` |
 | `GITLAB_SKILL_GLOBAL_CONFIG` | ❌ | 全局配置文件路径 | `~/.qoder/skills/gitlab-skill/config/project.json` |
 | `GITLAB_SKILL_PROJECT_CONFIG` | ❌ | 项目配置文件路径 | `项目/.qoder/skills/gitlab-skill/config/project.json` |
 
@@ -113,8 +113,8 @@ GITLAB_TOKEN=your_gitlab_private_token
 import os
 import sys
 
-os.environ['GITLAB_URL'] = 'http://gitlab.code.mob.com'
-os.environ['GITLAB_TOKEN'] = 'your_token'
+os.environ['GITLAB_URL'] = '<gitlab_url>'
+os.environ['GITLAB_TOKEN'] = '<your_token>'
 os.environ['GITLAB_SKILL_GLOBAL_CONFIG'] = '<user_home>/.qoder/skills/gitlab-skill/config/project.json'
 
 sys.path.insert(0, '<user_home>/.qoder/skills/gitlab-skill/scripts')
@@ -155,7 +155,7 @@ result = main.approve_merge_request({"mr_iid": 42})
 
 ## 获取 GitLab Token
 
-1. 登录 GitLab：http://gitlab.code.mob.com
+1. 登录 GitLab：<gitlab_url>
 2. 进入 **Settings → Access Tokens**
 3. 创建一个新 Token，勾选所需权限：
    - `api`：完整 API 访问
